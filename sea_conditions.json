@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T09:45:31Z",
+  "generatedAt": "2026-12-06T21:02:12Z",
   "attribution": "נתוני ים: Open-Meteo · DWD (CC BY 4.0)",
   "beaches": [
     {
@@ -11,10 +11,10 @@
       "today": {
         "date": "2026-12-06",
         "sunrise": "06:27",
-        "waveHeightNowM": 1.56,
-        "waveHeightMaxTodayM": 2.78,
-        "seaTempC": 22.0,
-        "windKmh": 12.1,
+        "waveHeightNowM": 2.62,
+        "waveHeightMaxTodayM": 2.62,
+        "seaTempC": 21.8,
+        "windKmh": 10.3,
         "currentKmh": 0.6,
         "afterStorm": false,
         "afterStormNote": null
@@ -22,15 +22,15 @@
       "forecast": [
         {
           "date": "2026-12-07",
-          "waveMaxM": 3.24
+          "waveMaxM": 3.22
         },
         {
           "date": "2026-12-08",
-          "waveMaxM": 2.56
+          "waveMaxM": 2.72
         },
         {
           "date": "2026-12-09",
-          "waveMaxM": 1.54
+          "waveMaxM": 1.36
         },
         {
           "date": "2026-12-10",
@@ -38,11 +38,11 @@
         },
         {
           "date": "2026-12-11",
-          "waveMaxM": 0.68
+          "waveMaxM": 0.92
         },
         {
           "date": "2026-12-12",
-          "waveMaxM": 0.78
+          "waveMaxM": 1.42
         }
       ]
     },
@@ -55,26 +55,26 @@
       "today": {
         "date": "2026-12-06",
         "sunrise": "06:27",
-        "waveHeightNowM": 1.48,
-        "waveHeightMaxTodayM": 2.36,
-        "seaTempC": 22.0,
-        "windKmh": 17.4,
-        "currentKmh": 0.6,
+        "waveHeightNowM": 2.28,
+        "waveHeightMaxTodayM": 2.28,
+        "seaTempC": 21.9,
+        "windKmh": 20.5,
+        "currentKmh": 0.8,
         "afterStorm": false,
         "afterStormNote": null
       },
       "forecast": [
         {
           "date": "2026-12-07",
-          "waveMaxM": 2.92
+          "waveMaxM": 2.96
         },
         {
           "date": "2026-12-08",
-          "waveMaxM": 2.48
+          "waveMaxM": 2.6
         },
         {
           "date": "2026-12-09",
-          "waveMaxM": 1.48
+          "waveMaxM": 1.32
         },
         {
           "date": "2026-12-10",
@@ -82,11 +82,11 @@
         },
         {
           "date": "2026-12-11",
-          "waveMaxM": 0.62
+          "waveMaxM": 0.78
         },
         {
           "date": "2026-12-12",
-          "waveMaxM": 0.66
+          "waveMaxM": 1.26
         }
       ]
     },
@@ -99,10 +99,10 @@
       "today": {
         "date": "2026-12-06",
         "sunrise": "06:27",
-        "waveHeightNowM": 1.56,
-        "waveHeightMaxTodayM": 2.62,
-        "seaTempC": 22.6,
-        "windKmh": 20.8,
+        "waveHeightNowM": 2.54,
+        "waveHeightMaxTodayM": 2.54,
+        "seaTempC": 22.4,
+        "windKmh": 22.6,
         "currentKmh": 0.6,
         "afterStorm": false,
         "afterStormNote": null
@@ -114,11 +114,11 @@
         },
         {
           "date": "2026-12-08",
-          "waveMaxM": 2.58
+          "waveMaxM": 2.7
         },
         {
           "date": "2026-12-09",
-          "waveMaxM": 1.52
+          "waveMaxM": 1.38
         },
         {
           "date": "2026-12-10",
@@ -126,11 +126,11 @@
         },
         {
           "date": "2026-12-11",
-          "waveMaxM": 0.64
+          "waveMaxM": 0.86
         },
         {
           "date": "2026-12-12",
-          "waveMaxM": 0.74
+          "waveMaxM": 1.36
         }
       ]
     },
@@ -143,38 +143,38 @@
       "today": {
         "date": "2026-12-06",
         "sunrise": "06:28",
-        "waveHeightNowM": 1.36,
-        "waveHeightMaxTodayM": 2.8,
-        "seaTempC": 22.5,
-        "windKmh": 21.9,
-        "currentKmh": 1.5,
+        "waveHeightNowM": 2.68,
+        "waveHeightMaxTodayM": 2.68,
+        "seaTempC": 22.4,
+        "windKmh": 25.6,
+        "currentKmh": 1.4,
         "afterStorm": false,
         "afterStormNote": null
       },
       "forecast": [
         {
           "date": "2026-12-07",
-          "waveMaxM": 3.12
+          "waveMaxM": 3.06
         },
         {
           "date": "2026-12-08",
-          "waveMaxM": 2.38
+          "waveMaxM": 2.58
         },
         {
           "date": "2026-12-09",
-          "waveMaxM": 1.38
+          "waveMaxM": 1.24
         },
         {
           "date": "2026-12-10",
-          "waveMaxM": 1.08
+          "waveMaxM": 1.06
         },
         {
           "date": "2026-12-11",
-          "waveMaxM": 0.72
+          "waveMaxM": 1.02
         },
         {
           "date": "2026-12-12",
-          "waveMaxM": 0.82
+          "waveMaxM": 1.46
         }
       ]
     },
@@ -187,26 +187,26 @@
       "today": {
         "date": "2026-12-06",
         "sunrise": "06:27",
-        "waveHeightNowM": 1.52,
-        "waveHeightMaxTodayM": 2.88,
-        "seaTempC": 22.5,
-        "windKmh": 20.2,
-        "currentKmh": 0.8,
+        "waveHeightNowM": 2.7,
+        "waveHeightMaxTodayM": 2.7,
+        "seaTempC": 22.4,
+        "windKmh": 16.6,
+        "currentKmh": 0.6,
         "afterStorm": false,
         "afterStormNote": null
       },
       "forecast": [
         {
           "date": "2026-12-07",
-          "waveMaxM": 3.28
+          "waveMaxM": 3.24
         },
         {
           "date": "2026-12-08",
-          "waveMaxM": 2.54
+          "waveMaxM": 2.7
         },
         {
           "date": "2026-12-09",
-          "waveMaxM": 1.5
+          "waveMaxM": 1.36
         },
         {
           "date": "2026-12-10",
@@ -214,11 +214,11 @@
         },
         {
           "date": "2026-12-11",
-          "waveMaxM": 0.68
+          "waveMaxM": 0.98
         },
         {
           "date": "2026-12-12",
-          "waveMaxM": 0.76
+          "waveMaxM": 1.46
         }
       ]
     },
@@ -231,38 +231,38 @@
       "today": {
         "date": "2026-12-06",
         "sunrise": "06:28",
-        "waveHeightNowM": 1.2,
-        "waveHeightMaxTodayM": 2.88,
-        "seaTempC": 22.2,
-        "windKmh": 19.4,
-        "currentKmh": 0.9,
+        "waveHeightNowM": 2.78,
+        "waveHeightMaxTodayM": 2.78,
+        "seaTempC": 22.1,
+        "windKmh": 18.8,
+        "currentKmh": 0.5,
         "afterStorm": false,
         "afterStormNote": null
       },
       "forecast": [
         {
           "date": "2026-12-07",
-          "waveMaxM": 3.22
+          "waveMaxM": 3.18
         },
         {
           "date": "2026-12-08",
-          "waveMaxM": 2.36
+          "waveMaxM": 2.52
         },
         {
           "date": "2026-12-09",
-          "waveMaxM": 1.32
+          "waveMaxM": 1.2
         },
         {
           "date": "2026-12-10",
-          "waveMaxM": 1.06
+          "waveMaxM": 1.02
         },
         {
           "date": "2026-12-11",
-          "waveMaxM": 0.76
+          "waveMaxM": 1.16
         },
         {
           "date": "2026-12-12",
-          "waveMaxM": 0.96
+          "waveMaxM": 1.58
         }
       ]
     },
@@ -277,8 +277,8 @@
         "sunrise": "06:21",
         "waveHeightNowM": null,
         "waveHeightMaxTodayM": null,
-        "seaTempC": 24.0,
-        "windKmh": 2.6,
+        "seaTempC": 23.9,
+        "windKmh": 2.1,
         "currentKmh": 0.0,
         "afterStorm": false,
         "afterStormNote": null
