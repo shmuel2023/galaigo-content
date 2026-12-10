@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:51:50Z",
+  "generatedAt": "2026-12-10T16:15:12Z",
   "attribution": "נתוני ים: Open-Meteo · DWD (CC BY 4.0)",
   "beaches": [
     {
@@ -11,34 +11,34 @@
       "today": {
         "date": "2026-12-10",
         "sunrise": "06:30",
-        "waveHeightNowM": 1.24,
-        "waveHeightMaxTodayM": 1.3,
-        "seaTempC": 20.7,
-        "windKmh": 8.2,
-        "currentKmh": 0.3,
+        "waveHeightNowM": 1.0,
+        "waveHeightMaxTodayM": 1.36,
+        "seaTempC": 20.8,
+        "windKmh": 4.6,
+        "currentKmh": 0.4,
         "afterStorm": false,
         "afterStormNote": null
       },
       "forecast": [
         {
           "date": "2026-12-11",
-          "waveMaxM": 0.84
+          "waveMaxM": 0.8
         },
         {
           "date": "2026-12-12",
-          "waveMaxM": 1.14
+          "waveMaxM": 1.08
         },
         {
           "date": "2026-12-13",
-          "waveMaxM": 1.4
+          "waveMaxM": 1.7
         },
         {
           "date": "2026-12-14",
-          "waveMaxM": 2.12
+          "waveMaxM": 2.4
         },
         {
           "date": "2026-12-15",
-          "waveMaxM": 1.54
+          "waveMaxM": 1.76
         },
         {
           "date": "2026-12-16",
@@ -55,34 +55,34 @@
       "today": {
         "date": "2026-12-10",
         "sunrise": "06:30",
-        "waveHeightNowM": 1.16,
-        "waveHeightMaxTodayM": 1.24,
+        "waveHeightNowM": 0.9,
+        "waveHeightMaxTodayM": 1.3,
         "seaTempC": 20.6,
-        "windKmh": 11.6,
-        "currentKmh": 0.4,
-        "afterStorm": false,
-        "afterStormNote": null
+        "windKmh": 5.7,
+        "currentKmh": 0.5,
+        "afterStorm": true,
+        "afterStormNote": "הים היה גבוה לאחרונה — עכשיו הזדמנות מצוינת, החול זז ונחשפו שכבות."
       },
       "forecast": [
         {
           "date": "2026-12-11",
-          "waveMaxM": 0.78
+          "waveMaxM": 0.74
         },
         {
           "date": "2026-12-12",
-          "waveMaxM": 0.96
+          "waveMaxM": 0.92
         },
         {
           "date": "2026-12-13",
-          "waveMaxM": 1.16
+          "waveMaxM": 1.38
         },
         {
           "date": "2026-12-14",
-          "waveMaxM": 1.82
+          "waveMaxM": 2.1
         },
         {
           "date": "2026-12-15",
-          "waveMaxM": 1.4
+          "waveMaxM": 1.5
         },
         {
           "date": "2026-12-16",
@@ -99,38 +99,38 @@
       "today": {
         "date": "2026-12-10",
         "sunrise": "06:30",
-        "waveHeightNowM": 1.22,
-        "waveHeightMaxTodayM": 1.3,
-        "seaTempC": 21.6,
-        "windKmh": 15.8,
-        "currentKmh": 0.2,
-        "afterStorm": false,
-        "afterStormNote": null
+        "waveHeightNowM": 0.96,
+        "waveHeightMaxTodayM": 1.36,
+        "seaTempC": 21.5,
+        "windKmh": 6.9,
+        "currentKmh": 0.3,
+        "afterStorm": true,
+        "afterStormNote": "הים היה גבוה לאחרונה — עכשיו הזדמנות מצוינת, החול זז ונחשפו שכבות."
       },
       "forecast": [
         {
           "date": "2026-12-11",
-          "waveMaxM": 0.84
+          "waveMaxM": 0.78
         },
         {
           "date": "2026-12-12",
-          "waveMaxM": 1.08
+          "waveMaxM": 1.04
         },
         {
           "date": "2026-12-13",
-          "waveMaxM": 1.32
+          "waveMaxM": 1.58
         },
         {
           "date": "2026-12-14",
-          "waveMaxM": 2.02
+          "waveMaxM": 2.32
         },
         {
           "date": "2026-12-15",
-          "waveMaxM": 1.5
+          "waveMaxM": 1.66
         },
         {
           "date": "2026-12-16",
-          "waveMaxM": 0.7
+          "waveMaxM": 0.68
         }
       ]
     },
@@ -143,38 +143,38 @@
       "today": {
         "date": "2026-12-10",
         "sunrise": "06:31",
-        "waveHeightNowM": 1.2,
-        "waveHeightMaxTodayM": 1.24,
-        "seaTempC": 21.7,
-        "windKmh": 10.6,
-        "currentKmh": 0.2,
-        "afterStorm": false,
-        "afterStormNote": null
+        "waveHeightNowM": 0.96,
+        "waveHeightMaxTodayM": 1.26,
+        "seaTempC": 21.6,
+        "windKmh": 9.6,
+        "currentKmh": 0.5,
+        "afterStorm": true,
+        "afterStormNote": "הים היה גבוה לאחרונה — עכשיו הזדמנות מצוינת, החול זז ונחשפו שכבות."
       },
       "forecast": [
         {
           "date": "2026-12-11",
-          "waveMaxM": 0.9
+          "waveMaxM": 0.82
         },
         {
           "date": "2026-12-12",
-          "waveMaxM": 1.14
+          "waveMaxM": 1.1
         },
         {
           "date": "2026-12-13",
-          "waveMaxM": 1.5
+          "waveMaxM": 1.76
         },
         {
           "date": "2026-12-14",
-          "waveMaxM": 2.08
+          "waveMaxM": 2.32
         },
         {
           "date": "2026-12-15",
-          "waveMaxM": 1.56
+          "waveMaxM": 1.68
         },
         {
           "date": "2026-12-16",
-          "waveMaxM": 0.7
+          "waveMaxM": 0.68
         }
       ]
     },
@@ -187,38 +187,38 @@
       "today": {
         "date": "2026-12-10",
         "sunrise": "06:30",
-        "waveHeightNowM": 1.24,
-        "waveHeightMaxTodayM": 1.3,
+        "waveHeightNowM": 1.0,
+        "waveHeightMaxTodayM": 1.36,
         "seaTempC": 21.5,
-        "windKmh": 15.0,
-        "currentKmh": 0.0,
+        "windKmh": 11.0,
+        "currentKmh": 0.4,
         "afterStorm": false,
         "afterStormNote": null
       },
       "forecast": [
         {
           "date": "2026-12-11",
-          "waveMaxM": 0.86
+          "waveMaxM": 0.82
         },
         {
           "date": "2026-12-12",
-          "waveMaxM": 1.14
+          "waveMaxM": 1.1
         },
         {
           "date": "2026-12-13",
-          "waveMaxM": 1.44
+          "waveMaxM": 1.74
         },
         {
           "date": "2026-12-14",
-          "waveMaxM": 2.14
+          "waveMaxM": 2.42
         },
         {
           "date": "2026-12-15",
-          "waveMaxM": 1.6
+          "waveMaxM": 1.78
         },
         {
           "date": "2026-12-16",
-          "waveMaxM": 0.72
+          "waveMaxM": 0.7
         }
       ]
     },
@@ -231,10 +231,10 @@
       "today": {
         "date": "2026-12-10",
         "sunrise": "06:31",
-        "waveHeightNowM": 1.22,
-        "waveHeightMaxTodayM": 1.22,
-        "seaTempC": 21.2,
-        "windKmh": 7.9,
+        "waveHeightNowM": 1.0,
+        "waveHeightMaxTodayM": 1.2,
+        "seaTempC": 21.1,
+        "windKmh": 8.1,
         "currentKmh": 0.3,
         "afterStorm": false,
         "afterStormNote": null
@@ -242,27 +242,27 @@
       "forecast": [
         {
           "date": "2026-12-11",
-          "waveMaxM": 1.02
+          "waveMaxM": 0.82
         },
         {
           "date": "2026-12-12",
-          "waveMaxM": 1.2
+          "waveMaxM": 1.14
         },
         {
           "date": "2026-12-13",
-          "waveMaxM": 1.68
+          "waveMaxM": 1.94
         },
         {
           "date": "2026-12-14",
-          "waveMaxM": 2.12
+          "waveMaxM": 2.36
         },
         {
           "date": "2026-12-15",
-          "waveMaxM": 1.58
+          "waveMaxM": 1.72
         },
         {
           "date": "2026-12-16",
-          "waveMaxM": 0.7
+          "waveMaxM": 0.66
         }
       ]
     },
@@ -277,9 +277,9 @@
         "sunrise": "06:23",
         "waveHeightNowM": null,
         "waveHeightMaxTodayM": null,
-        "seaTempC": 23.7,
-        "windKmh": 5.0,
-        "currentKmh": 0.0,
+        "seaTempC": 23.6,
+        "windKmh": 13.0,
+        "currentKmh": 0.2,
         "afterStorm": false,
         "afterStormNote": null
       },
