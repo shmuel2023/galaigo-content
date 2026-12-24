@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:25:38Z",
+  "generatedAt": "2026-12-24T08:08:21Z",
   "attribution": "נתוני ים: Open-Meteo · DWD (CC BY 4.0)",
   "beaches": [
     {
@@ -9,40 +9,40 @@
       "lat": 32.088,
       "lon": 34.767,
       "today": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "sunrise": "06:38",
-        "waveHeightNowM": 0.36,
-        "waveHeightMaxTodayM": 0.52,
-        "seaTempC": 19.7,
-        "windKmh": 4.6,
+        "waveHeightNowM": 0.44,
+        "waveHeightMaxTodayM": 0.48,
+        "seaTempC": 19.8,
+        "windKmh": 1.8,
         "currentKmh": 0.0,
         "afterStorm": false,
         "afterStormNote": null
       },
       "forecast": [
         {
-          "date": "2026-12-24",
-          "waveMaxM": 0.38
-        },
-        {
           "date": "2026-12-25",
-          "waveMaxM": 0.46
+          "waveMaxM": 0.48
         },
         {
           "date": "2026-12-26",
-          "waveMaxM": 0.62
+          "waveMaxM": 0.52
         },
         {
           "date": "2026-12-27",
-          "waveMaxM": 0.7
+          "waveMaxM": 0.54
         },
         {
           "date": "2026-12-28",
-          "waveMaxM": 3.44
+          "waveMaxM": 2.7
         },
         {
           "date": "2026-12-29",
-          "waveMaxM": 2.92
+          "waveMaxM": 2.76
+        },
+        {
+          "date": "2026-12-30",
+          "waveMaxM": 1.54
         }
       ]
     },
@@ -53,24 +53,108 @@
       "lat": 31.673,
       "lon": 34.556,
       "today": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "sunrise": "06:38",
-        "waveHeightNowM": 0.34,
-        "waveHeightMaxTodayM": 0.46,
-        "seaTempC": 18.5,
-        "windKmh": 3.9,
-        "currentKmh": 1.0,
+        "waveHeightNowM": 0.42,
+        "waveHeightMaxTodayM": 0.44,
+        "seaTempC": 18.2,
+        "windKmh": 4.8,
+        "currentKmh": 0.4,
         "afterStorm": false,
         "afterStormNote": null
       },
       "forecast": [
         {
-          "date": "2026-12-24",
-          "waveMaxM": 0.34
+          "date": "2026-12-25",
+          "waveMaxM": 0.46
         },
+        {
+          "date": "2026-12-26",
+          "waveMaxM": 0.46
+        },
+        {
+          "date": "2026-12-27",
+          "waveMaxM": 0.48
+        },
+        {
+          "date": "2026-12-28",
+          "waveMaxM": 2.48
+        },
+        {
+          "date": "2026-12-29",
+          "waveMaxM": 2.6
+        },
+        {
+          "date": "2026-12-30",
+          "waveMaxM": 1.48
+        }
+      ]
+    },
+    {
+      "id": "palmachim",
+      "name": "חוף פלמחים",
+      "region": "מרכז",
+      "lat": 31.93,
+      "lon": 34.698,
+      "today": {
+        "date": "2026-12-24",
+        "sunrise": "06:38",
+        "waveHeightNowM": 0.44,
+        "waveHeightMaxTodayM": 0.46,
+        "seaTempC": 18.6,
+        "windKmh": 3.7,
+        "currentKmh": 0.4,
+        "afterStorm": false,
+        "afterStormNote": null
+      },
+      "forecast": [
         {
           "date": "2026-12-25",
           "waveMaxM": 0.46
+        },
+        {
+          "date": "2026-12-26",
+          "waveMaxM": 0.48
+        },
+        {
+          "date": "2026-12-27",
+          "waveMaxM": 0.52
+        },
+        {
+          "date": "2026-12-28",
+          "waveMaxM": 2.62
+        },
+        {
+          "date": "2026-12-29",
+          "waveMaxM": 2.74
+        },
+        {
+          "date": "2026-12-30",
+          "waveMaxM": 1.54
+        }
+      ]
+    },
+    {
+      "id": "caesarea-aqueduct",
+      "name": "חוף האקוודוקט, קיסריה",
+      "region": "חוף הכרמל",
+      "lat": 32.516,
+      "lon": 34.892,
+      "today": {
+        "date": "2026-12-24",
+        "sunrise": "06:39",
+        "waveHeightNowM": 0.64,
+        "waveHeightMaxTodayM": 0.7,
+        "seaTempC": 20.0,
+        "windKmh": 27.6,
+        "currentKmh": 0.6,
+        "afterStorm": false,
+        "afterStormNote": null
+      },
+      "forecast": [
+        {
+          "date": "2026-12-25",
+          "waveMaxM": 0.66
         },
         {
           "date": "2026-12-26",
@@ -82,99 +166,15 @@
         },
         {
           "date": "2026-12-28",
-          "waveMaxM": 3.34
+          "waveMaxM": 2.7
         },
         {
           "date": "2026-12-29",
-          "waveMaxM": 2.9
-        }
-      ]
-    },
-    {
-      "id": "palmachim",
-      "name": "חוף פלמחים",
-      "region": "מרכז",
-      "lat": 31.93,
-      "lon": 34.698,
-      "today": {
-        "date": "2026-12-23",
-        "sunrise": "06:38",
-        "waveHeightNowM": 0.36,
-        "waveHeightMaxTodayM": 0.48,
-        "seaTempC": 18.9,
-        "windKmh": 3.9,
-        "currentKmh": 0.4,
-        "afterStorm": false,
-        "afterStormNote": null
-      },
-      "forecast": [
-        {
-          "date": "2026-12-24",
-          "waveMaxM": 0.36
+          "waveMaxM": 2.62
         },
         {
-          "date": "2026-12-25",
-          "waveMaxM": 0.46
-        },
-        {
-          "date": "2026-12-26",
-          "waveMaxM": 0.56
-        },
-        {
-          "date": "2026-12-27",
-          "waveMaxM": 0.66
-        },
-        {
-          "date": "2026-12-28",
-          "waveMaxM": 3.42
-        },
-        {
-          "date": "2026-12-29",
-          "waveMaxM": 2.98
-        }
-      ]
-    },
-    {
-      "id": "caesarea-aqueduct",
-      "name": "חוף האקוודוקט, קיסריה",
-      "region": "חוף הכרמל",
-      "lat": 32.516,
-      "lon": 34.892,
-      "today": {
-        "date": "2026-12-23",
-        "sunrise": "06:39",
-        "waveHeightNowM": 0.48,
-        "waveHeightMaxTodayM": 0.72,
-        "seaTempC": 20.1,
-        "windKmh": 15.1,
-        "currentKmh": 0.4,
-        "afterStorm": false,
-        "afterStormNote": null
-      },
-      "forecast": [
-        {
-          "date": "2026-12-24",
-          "waveMaxM": 0.7
-        },
-        {
-          "date": "2026-12-25",
-          "waveMaxM": 0.66
-        },
-        {
-          "date": "2026-12-26",
-          "waveMaxM": 0.64
-        },
-        {
-          "date": "2026-12-27",
-          "waveMaxM": 0.76
-        },
-        {
-          "date": "2026-12-28",
-          "waveMaxM": 3.06
-        },
-        {
-          "date": "2026-12-29",
-          "waveMaxM": 2.56
+          "date": "2026-12-30",
+          "waveMaxM": 1.46
         }
       ]
     },
@@ -185,40 +185,40 @@
       "lat": 32.328,
       "lon": 34.849,
       "today": {
-        "date": "2026-12-23",
-        "sunrise": "06:38",
-        "waveHeightNowM": 0.36,
-        "waveHeightMaxTodayM": 0.56,
+        "date": "2026-12-24",
+        "sunrise": "06:39",
+        "waveHeightNowM": 0.46,
+        "waveHeightMaxTodayM": 0.5,
         "seaTempC": 20.3,
-        "windKmh": 4.4,
+        "windKmh": 9.6,
         "currentKmh": 0.0,
         "afterStorm": false,
         "afterStormNote": null
       },
       "forecast": [
         {
-          "date": "2026-12-24",
-          "waveMaxM": 0.42
-        },
-        {
           "date": "2026-12-25",
-          "waveMaxM": 0.42
+          "waveMaxM": 0.48
         },
         {
           "date": "2026-12-26",
-          "waveMaxM": 0.66
+          "waveMaxM": 0.54
         },
         {
           "date": "2026-12-27",
-          "waveMaxM": 0.74
+          "waveMaxM": 0.58
         },
         {
           "date": "2026-12-28",
-          "waveMaxM": 3.42
+          "waveMaxM": 2.76
         },
         {
           "date": "2026-12-29",
-          "waveMaxM": 2.84
+          "waveMaxM": 2.76
+        },
+        {
+          "date": "2026-12-30",
+          "waveMaxM": 1.54
         }
       ]
     },
@@ -229,40 +229,40 @@
       "lat": 32.826,
       "lon": 34.955,
       "today": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "sunrise": "06:39",
-        "waveHeightNowM": 0.46,
-        "waveHeightMaxTodayM": 0.72,
-        "seaTempC": 19.9,
-        "windKmh": 19.0,
-        "currentKmh": 0.2,
+        "waveHeightNowM": 0.72,
+        "waveHeightMaxTodayM": 0.84,
+        "seaTempC": 19.8,
+        "windKmh": 26.8,
+        "currentKmh": 0.3,
         "afterStorm": false,
         "afterStormNote": null
       },
       "forecast": [
         {
-          "date": "2026-12-24",
-          "waveMaxM": 0.84
-        },
-        {
           "date": "2026-12-25",
-          "waveMaxM": 0.84
+          "waveMaxM": 0.86
         },
         {
           "date": "2026-12-26",
-          "waveMaxM": 0.66
+          "waveMaxM": 0.56
         },
         {
           "date": "2026-12-27",
-          "waveMaxM": 0.8
+          "waveMaxM": 0.62
         },
         {
           "date": "2026-12-28",
-          "waveMaxM": 2.72
+          "waveMaxM": 2.64
         },
         {
           "date": "2026-12-29",
-          "waveMaxM": 2.4
+          "waveMaxM": 2.5
+        },
+        {
+          "date": "2026-12-30",
+          "waveMaxM": 1.42
         }
       ]
     },
@@ -273,21 +273,17 @@
       "lat": 29.556,
       "lon": 34.951,
       "today": {
-        "date": "2026-12-23",
-        "sunrise": "06:31",
+        "date": "2026-12-24",
+        "sunrise": "06:32",
         "waveHeightNowM": null,
         "waveHeightMaxTodayM": null,
-        "seaTempC": 22.9,
-        "windKmh": 4.7,
+        "seaTempC": 23.0,
+        "windKmh": 1.1,
         "currentKmh": 0.0,
         "afterStorm": false,
         "afterStormNote": null
       },
       "forecast": [
-        {
-          "date": "2026-12-24",
-          "waveMaxM": null
-        },
         {
           "date": "2026-12-25",
           "waveMaxM": null
@@ -306,6 +302,10 @@
         },
         {
           "date": "2026-12-29",
+          "waveMaxM": null
+        },
+        {
+          "date": "2026-12-30",
           "waveMaxM": null
         }
       ]
